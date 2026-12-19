@@ -1,0 +1,4 @@
+sqlglot
+GitPython
+duckdb
+pytest

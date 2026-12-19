@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.wal
+data/
+site/
+sample_project/
